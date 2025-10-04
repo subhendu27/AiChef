@@ -1,0 +1,5 @@
+{
+  "name": "AI Recipe Chef",
+  "description": "Generate delicious recipes from the ingredients you already have in your kitchen. This mobile-first web app is designed to be easily integrated into a hybrid mobile application using a WebView, like in an Android Studio project.",
+  "requestFramePermissions": []
+}
